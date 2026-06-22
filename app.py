@@ -7,7 +7,7 @@ import joblib
 # Ensure Python can find our preprocessing script inside the src/ folder
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'src')))
 from preprocess import clean_text
-w
+
 # 1. Page Configuration
 st.set_page_config(
     page_title="Fake News Detector",
