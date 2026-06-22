@@ -2,7 +2,7 @@
 
 A Full-Stack Machine Learning application that utilizes Natural Language Processing (NLP) and a high-performance **Passive-Aggressive Classifier** baseline to analyze linguistic patterns and flag potential text-based misinformation in real time.
 
-**[Live Web App Demo Link](https://share.streamlit.io/anachauhan/fake-news-detector)**
+**[Live Web App Demo Link](https://fake-news-detector-miniproject-777.streamlit.app/)**
 
 ---
 
